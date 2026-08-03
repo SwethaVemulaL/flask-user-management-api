@@ -1,29 +1,56 @@
 # Flask User Management API
-A REST API built using Flask and SQLite
+## Project Description
+
+This project is a REST API developed using Flask and SQLite.
+
+It provides user registration, login using JWT authentication,
+role-based authorization, CRUD operations,
+password reset using OTP, Swagger documentation,
+logging and exception handling.
 
 ## Features
-- User Registration and login
-- JWT access and refresh tokens
-- Role-based authorization
-- User CURDA operations
-- Search, filtering, sorting and pagination
-- Image upload, view, replace and delete
-- Change password
-- Forgot password using OTP
-- OTP expiry, resend cooldown and attempt limit
-- Reset password
+
+- User Registration
+- Login
+- JWT Authentication
+- CRUD Operations
+- Search
+- Pagination
+- Sorting
+- Role-based Authorization
+- Image Upload
+- Change Password
+- Forgot Password
+- Verify OTP
+- Reset Password
+- Swagger
 - Logging
-- Exception handling
-- Unit testing
+- Exception Handling
+- Unit Testing
 
 ## Technologies
+
 - Python
 - Flask
 - SQLite
+- JWT
 - bcrypt
-- Pyjwt
 - Flasgger
+- Git
+- GitHub
 
 ## Installation
-'''bash
+
 pip install -r requirements.txt
+
+## Run Project
+
+python app.py
+
+## Swagger
+
+http://127.0.0.1:5000/apidocs/
+
+## Author
+
+Swetha Vemula
